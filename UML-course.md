@@ -13,7 +13,7 @@ http://www.loufranco.com/wp-content/uploads/2012/11/cheatsheet.pdf
 - Strong Association (**cardinal arrow**): holds reference to ClassB instance
 
 ##~~Agregation~~
-Martin Fowler suggest that the aggregation link should not be used at all because it has no added value and it disturb consistency, Quoting  Jim Rumbaugh "Think of it as a modeling placebo".
+Martin F. suggest that the aggregation link should not be used at all because it has no added value and it disturb consistency, Quoting  Jim Rumbaugh "Think of it as a modeling placebo".
 
 ##Composition
 ClassA is deleted then ClassB is also deleted as a result. (**full diamond**)
